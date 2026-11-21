@@ -1,6 +1,4 @@
-# Can You Trust the Reasoning Trace? (working title)
-
-> DRAFT. The narrated script in section 4 was checked against the blessed 11labs text on 2026-11-20 (the only difference is a typo fix in the second paragraph). Remaining before publishing: replace the working title with the shipped title from the upload metadata, and recheck the links.
+# Reasoning Traces: Useful to Monitor, Risky to Log
 
 Companion document for the AI-Infosec video on reasoning traces.
 
@@ -193,7 +191,7 @@ Here's your assignment for this week. Find the agents in your environment that w
 - Panfilov et al., Stealing Reasoning Traces from Proprietary LLM APIs: https://arxiv.org/abs/2608.09867
 - Green et al., Leaky Thoughts: Large Reasoning Models Are Not Private Thinkers (EMNLP 2025): https://arxiv.org/abs/2506.15674
 
-Checked on 2026-11-20 against saved exports of the Chen, Baker and Korbak papers, the OpenAI page, and the DeepSeek and Microsoft documents, and against live pages for the Anthropic post and the three remaining papers (abstracts, plus selected sections of the encrypted-block paper). A recheck that every link still resolves before publishing is still open. Errors or corrections: open an issue or leave a comment on the video and this file will be updated with a dated erratum.
+Checked on 2026-11-20 against saved exports of the Chen, Baker and Korbak papers, the OpenAI page, and the DeepSeek and Microsoft documents, and against live pages for the Anthropic post and the three remaining papers (abstracts, plus selected sections of the encrypted-block paper). All ten links above returned HTTP 200 on 2026-11-21 (status only; page content was not re-read). Errors or corrections: open an issue or leave a comment on the video and this file will be updated with a dated erratum.
 
 ## License
 
