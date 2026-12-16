@@ -153,7 +153,7 @@ Defaults and features change. Check the current documentation before relying on 
 |---|---|
 | garak (NVIDIA) | 5 generations per prompt by default. Includes static, dynamic and adaptive probes. Its FAQ says it is not a benchmark and advises against relying on scores more than six months old. |
 | PyRIT (Microsoft) | Multi-turn attacks run until the scorer says the objective is met or a turn limit is reached. Its scorers can be measured against human labels. |
-| Promptfoo (now part of OpenAI) | 5 tests per plugin by default. Attack generation uses Promptfoo's remote service by default, and the Hydra strategy uses a cloud agent that evaluates earlier turns. The pages I read do not list exactly what is sent. Find out before testing client data. |
+| Promptfoo (now part of OpenAI) | 5 tests per plugin by default. Attack generation uses Promptfoo's remote service by default, and the Hydra strategy uses a cloud agent that evaluates earlier turns. Its [data handling page](https://www.promptfoo.dev/docs/red-team/troubleshooting/data-handling/) says that without your own OpenAI key or login, hosted generation and grading send, among other things, your application purpose, and for grading the prompt and the target's response. The remote-generation disable flags are not network isolation. |
 
 I found no required trial count or pass threshold for calling a finding fixed in the documentation I read for these three.
 
@@ -239,6 +239,7 @@ Which brings up the thing to check this week. Pull the last AI finding your team
 | garak, https://github.com/NVIDIA/garak | Project documentation |
 | PyRIT, https://microsoft.github.io/PyRIT/ | Project documentation |
 | Promptfoo, https://www.promptfoo.dev/docs/red-team/ | Vendor documentation |
+| Promptfoo data handling, https://www.promptfoo.dev/docs/red-team/troubleshooting/data-handling/ | Vendor documentation |
 
 The trial tables are my own calculation from the binomial distribution.
 
